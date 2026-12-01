@@ -1,0 +1,6 @@
+Business City 3D 13.3 – postacie
+
+Wypakuj CAŁĄ zawartość ZIP do folderu gry 13.2 (lub 13.1 po aktualizacji 13.2). Zezwól na zastąpienie index.html i tryb_zgodnosci.html.
+Nie usuwaj istniejącego katalogu assets. Uruchom index.html.
+23 unikalne modele, 20 przechodniów, Maja, Lena, Victoria. Modele GLB wczytują się w pobliżu gracza, kolejno. Kuba bez zmian. WebGL i internet do dekoderów Three.js wymagane dla animowanych modeli; fallback proceduralny zachowany.
+Przechodnie: różne prędkości, postoje, kontrola przeszkód i ruchu.

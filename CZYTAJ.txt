@@ -1,0 +1,127 @@
+WERSJA 14.0 — WNĘTRZA
+Rozpakuj cały ZIP, uruchom index.html. H przy znaczniku przedsiębiorstwa: wejście i wyjście. Wnętrza: EventBox, coworking, Centrum biznesu, Victoria Capital, Sky Tower, pizzeria. Wyposażenie ładuje się dopiero po wejściu; pierwsza wizyta może chwilę potrwać. Cienie domyślnie wyłączone. Ceny w menu są przykładowe.
+
+BUSINESS CITY 3D 13.6 – płynność i ładowanie modeli
+Business City 3D 13.6
+Usunięto nieprzezroczyste pola imitujące cienie pod pojazdami, postaciami i meblami. Cienie 3D są domyślnie wyłączone we wszystkich presetach, dostępne na żądanie. Modele miasta pojawiają się partiami, wcześniej ładowane są główne budynki, palmy i sygnalizacja. Wnętrza są ładowane przy pierwszym wejściu. Pozostałe modele są zachowane.
+
+BUSINESS CITY 3D 13.5 – korekty miasta
+
+Pełna paczka na bazie 13.4. Otwórz index.html po rozpakowaniu.
+- Nowa sygnalizacja traffic-light.glb (WebGL), rzeczywiste soczewki, cykl zgodny z ruchem aut, uproszczona wersja Canvas.
+- Smukłe latarnie LED wykonane proceduralnie na podstawie typu przesłanego modelu (kompresja Meshopt/KTX2 nieobsługiwana w obecnym importerze). Oba modele Tevy zachowane w models.
+- Usunięcie kafelków GPS i sztucznych kolorowych prostokątów na jezdni; GPS nadal na minimapie i etykiecie celu.
+- Automaty przesunięte przy elewacje, kontrola obrysu stałych obiektów na chodniku i odsunięcie od przejść.
+- Obniżenie kratek ściekowych, likwidacja odstających spoin i wypełnienie przerwy przy krawężnikach.
+- Korekta punktów startowych aut i linii zatrzymania; zachowane tryby wydajności 13.4.
+
+BUSINESS CITY 3D – 13.3 | Pełna wersja
+
+Rozpakuj cały folder Business_City_13_3. Uruchom index.html w Chrome. Nie trzeba instalować wcześniejszych wersji ani poprawek. Alternatywnie uruchom tryb_zgodnosci.html.
+
+Zawiera pełną wersję 13.1 oraz poprawki 13.1, 13.2 i 13.3 (postacie). Animowane modele wymagają WebGL oraz połączenia z internetem do zewnętrznych bibliotek/dekoderów. Nowe tekstury wnętrz przesłane oddzielnie nie są jeszcze wdrożone. Pełny test graficzny 13.3 nie został potwierdzony.
+
+--- HISTORIA ---
+BUSINESS CITY 3D – 13.2 (poprawka przygotowawcza)
+
+Zmiany: proceduralne wykończenie istniejących podłóg (deski, płytki/kamień), subtelne odbicia od światła we wnętrzach, przyciemnienie styku podłogi ze ścianą, nieco szerszy filtr cieni miasta, wyłączenie różowej mgły w pomieszczeniach. Canvas: przyciemnienie przy ścianach. Nie dodano jeszcze docelowych tekstur wnętrz ani modeli wyposażenia i postaci; wymagają plików źródłowych. Mechanika i zasoby 13.1 zachowane.
+
+BUSINESS CITY 3D – 12.9 • wnętrza
+
+Rozpakuj cały folder i uruchom index.html w Chrome. Tryb zgodności: tryb_zgodnosci.html.
+11 dostarczonych modeli mebli, 22 warianty GLB w assets. Nowe wnętrza EventBox, Victoria Capital i pizzerii, z obrysami kolizji mebli. Zastosowano stoły dębowe jako stanowiska pracy; komputery, oświetlenie i lada pozostają proceduralne. Nowe modele jachtu i wyposażenia ulic w ostatnich dwóch partiach są kopiami wcześniej wczytanych plików. Nie otrzymano nowego wieżowca; zachowano Modern Office Skyscraper. Nie zmieniano modeli ludzi ani wersji fabularnej 1.7.1. Materiały: tekstury koloru bazowego, bez pełnego PBR. Źródła nowych mebli: pliki przekazane przez użytkownika, wykaz interior_manifest.json; licencje należy potwierdzić przed dystrybucją. Zmodyfikowano geometrię, tekstury i skalę.
+
+Test izolowany wnętrz w przeglądarce Canvas: 11/11 nowych modeli mebli, 13 obiektów w EventBox, 16 w Victoria Capital i 20 w pizzerii. Wszystkie trzy wnętrza wyrenderowane bez błędów JavaScript, wejścia i ścieżki do postaci dostępne. Nie przeprowadzono pełnego testu WebGL ani ponownego testu całego miasta z nowymi wnętrzami.
+
+--- HISTORIA 12.8 ---
+BUSINESS CITY 3D – 12.8 • architektura i wyposażenie miasta
+
+Rozpakuj cały folder. Uruchom index.html w Chrome. Jeżeli WebGL zawodzi, uruchom tryb_zgodnosci.html. Nie otwieraj pliku wewnątrz ZIP. Wbudowane modele statyczne i samochody nie wymagają internetu; animowany Kuba nadal wymaga zewnętrznych dekoderów.
+
+39 grup modeli z dostarczonych plików: 37 rodzajów wyposażenia oraz dwa budynki z modułów Poly Haven. Łącznie 53 grupy wbudowanych modeli statycznych i pojazdów wczytane w teście. Nowe elementy są przypisane do konkretnych miejsc, a 63 dodatkowe obiekty mają prostokątne obrysy kolizji. Moduły loftowe zastąpiły budynek coworkingu; moduły miejskie wykorzystano w zabudowie tła. Pozostałe główne budynki zachowano. Odczyt tekstur dotyczy map koloru bazowego; obecny silnik nie renderuje pełnego PBR. Sygnalizacja zachowuje dotychczasowe sterowanie ruchem, a fazę wskazuje kolorowy znacznik nad modelem. Znaki robót umieszczono poza jezdnią. Dodatkowe modele przechodniów/bohaterek pozostają do pozyskania. Nie zmieniano wersji edukacyjnej 1.7.1.
+
+Testy: parser Node.js odczytał 78 wariantów nowych modeli, bez renderowania bitmap. W osadzonym teście przeglądarkowym Canvas załadowano wszystkie 39 nowych grup, 53 łącznie, bez błędów JavaScript, narysowano klatkę ulicy i mariny, GPS znalazł trasę do siedmiu misji. WebGL oraz płynność w normalnej rozgrywce nie zostały potwierdzone. Tryb Canvas ma mocno uproszczone tekstury i geometrię. Lokalny test HTTP blokowany przez środowisko testowe. Nowe obrysy kolizji nie są pełną fizyką siatek.
+
+Źródła nowych modeli: pliki przekazane przez użytkownika, wykaz w city_manifest.json. Architektura i część roślinności: Poly Haven (CC0), https://polyhaven.com/ ; pozostałe wyposażenie: modele z przesłanych paczek GLB (m.in. Mint/Vinish, źródła należy zweryfikować przed publiczną dystrybucją). Zmodyfikowano geometrię, skalę, materiały i rozmieszczenie. Pliki źródłowe nie zostały powielone; warianty do gry osadzono w assets/*.js. Autorzy i licencje poprzednich modeli: patrz zachowana informacja poniżej.
+
+--- HISTORIA 12.7 ---
+BUSINESS CITY 3D – 12.7
+
+Nowe sloty krajobrazu w panelu Modele GLB: Palma, Ławka uliczna, Latarnia uliczna, Donica, Krzew w donicy. Jeden import zastępuje wszystkie odpowiedniki w mieście; usunięcie modelu przywraca geometrię. Modele dopasowywane do istniejących rozmiarów i miejsc, z możliwością obrotu. Limity na element powtarzalny: 22 tys. trójkątów w WebGL i 1200 w Canvas. Modele krajobrazu nie są dołączone; należy je pozyskać i importować. Testy: składnia oraz wydzielanie zakresów statycznych i kolejka modeli w Node, bez renderowania. Sprawdzono 46 palm, 22 latarnie, 15 ławek, 20 donic i 20 krzewów: 123 zakresy bez nakładania, kompletna kolejka modeli oraz przywrócenie oryginalnej geometrii.
+
+Rozpakuj cały folder i uruchom index.html w Chrome. Tryb zgodności: tryb_zgodnosci.html.
+11 nowych modeli ruchu ulicznego w dwóch poziomach szczegółowości, 12 aut NPC wraz z wcześniejszym Silver Sedan. Dziesięć nowych modeli ma animowane koła. Zachowano model gracza CarConcept, wieżowiec i postacie z wersji 12.6.
+Dziewięć modeli Vinish ma 4 odrębne koła, w Black SUV wydzielono 4 koła. W pickupie koła są połączone z nadwoziem, dlatego nie obracają się w tej wersji. Koło zapasowe terenówki nie obraca się. Dostawczak lod0 (1).glb pozostaje w models/delivery-van-original.glb; kompresja Meshopt/KTX2 nie jest obsługiwana przez obecny samodzielny importer pojazdów.
+Wizualizacja materiałów: uproszczone oświetlenie i tekstury bazowe, bez pełnego PBR. Modele zoptymalizowane pod obecny silnik; pełna geometria źródłowa pozostaje w plikach przesłanych przez użytkownika.
+
+TESTY: parser geometrii gry w Node.js odczytał wszystkie 14 modeli w obu wariantach (z pominięciem dekodowania bitmap i renderowania). Symulacja 2400 kroków na wariant nie wykazała nakładania się obrysów aut. Niektóre pojazdy mogą zatrzymać się w zatorze. Pełny test przeglądarkowy nie został ukończony: lokalny plik jest blokowany, a test osadzony przekroczył czas. Konieczna weryfikacja płynności i wyglądu w Chrome.
+
+LICENCJE I AUTORZY:
+Retro City Car — vinish.dev, CC BY 4.0, https://vinish.dev/free-3d-models/ ; https://creativecommons.org/licenses/by/4.0/ . Zmiany: redukcja geometrii i tekstur, uproszczenie materiałów, nazwy węzłów kół.
+Muscle Coupe — vinish.dev, CC BY 4.0, https://vinish.dev/free-3d-models/ ; https://creativecommons.org/licenses/by/4.0/ . Zmiany: redukcja geometrii i tekstur, uproszczenie materiałów, nazwy węzłów kół.
+Rear-engine Sports Coupe — vinish.dev, CC BY 4.0, https://vinish.dev/free-3d-models/ ; https://creativecommons.org/licenses/by/4.0/ . Zmiany: redukcja geometrii i tekstur, uproszczenie materiałów, nazwy węzłów kół.
+Luxury SUV — vinish.dev, CC BY 4.0, https://vinish.dev/free-3d-models/ ; https://creativecommons.org/licenses/by/4.0/ . Zmiany: redukcja geometrii i tekstur, uproszczenie materiałów, nazwy węzłów kół.
+Boxy Off-Roader — vinish.dev, CC BY 4.0, https://vinish.dev/free-3d-models/ ; https://creativecommons.org/licenses/by/4.0/ . Zmiany: redukcja geometrii i tekstur, uproszczenie materiałów, nazwy węzłów kół.
+Luxury Limousine — vinish.dev, CC BY 4.0, https://vinish.dev/free-3d-models/ ; https://creativecommons.org/licenses/by/4.0/ . Zmiany: redukcja geometrii i tekstur, uproszczenie materiałów, nazwy węzłów kół.
+Sport Sedan — vinish.dev, CC BY 4.0, https://vinish.dev/free-3d-models/ ; https://creativecommons.org/licenses/by/4.0/ . Zmiany: redukcja geometrii i tekstur, uproszczenie materiałów, nazwy węzłów kół.
+Executive Sedan — vinish.dev, CC BY 4.0, https://vinish.dev/free-3d-models/ ; https://creativecommons.org/licenses/by/4.0/ . Zmiany: redukcja geometrii i tekstur, uproszczenie materiałów, nazwy węzłów kół.
+Blue Pickup Truck — model dostarczony przez użytkownika, źródło wskazane w rozmowie: https://mint.gg/free-3d-models/blue-pickup-truck . Plik nie zawiera metadanych licencji; potwierdzić licencję przed publiczną dystrybucją. Zmiany: redukcja geometrii i tekstur.
+Black SUV — model dostarczony przez użytkownika, źródło wskazane w rozmowie: https://mint.gg/free-3d-models/black-suv . Plik nie zawiera metadanych licencji; potwierdzić licencję przed publiczną dystrybucją. Zmiany: redukcja geometrii i tekstur, wydzielenie kół.
+Hot Hatchback — vinish.dev, CC BY 4.0, https://vinish.dev/free-3d-models/ ; https://creativecommons.org/licenses/by/4.0/ . Zmiany: redukcja geometrii i tekstur, uproszczenie materiałów, nazwy węzłów kół.
+Delivery Van — tevy.dev, CC0 1.0, https://tevy.dev/models/delivery-van . Oryginał zachowany, nieaktywny.
+
+--- Poprzednie wersje ---
+BUSINESS CITY 3D – 12.6
+
+Uruchom index.html po rozpakowaniu całego archiwum. Internet jest potrzebny dla animowanych postaci GLB (Three.js, Meshopt, KTX2). Alternatywnie tryb_zgodnosci.html.
+
+Nowości: obrót czterech rzeczywistych kół CarConcept i Silver Sedan na podstawie przebytej drogi, skręt przednich kół samochodu gracza, nowe smuklejsze sylwetki i detale ubrań oraz fryzur Mai, Leny i Victorii, dopracowane dodatki i oświetlenie Kuby. Nowe postacie żeńskie są nadal proceduralne do czasu importu odpowiednich modeli GLB. Panel Modele GLB pozwala podmieniać Maję, Lenę, Victorię i przechodniów na modele animowane w WebGL (wymaga aktywnego modelu Kuby i dekoderów). Rozbudowano detale fasad i witryn.
+
+Budynki: panel Modele GLB pozwala wczytać plik do wybranego obiektu, dopasowuje jego skalę do działki, umożliwia obrót. Model musi być samodzielnym GLB 2.0 z osadzonymi teksturami JPEG/PNG/WebP, bez wymaganych rozszerzeń Draco, Meshopt, KTX2. Limity: 48 MB i 120 tys. trójkątów na model, w Canvas 18 tys. trójkątów. W praktyce zalecane 5–20 MB, 15–50 tys. trójkątów i tekstury 1024–2048 px. Zachowaj oryginalny plik; wnętrza i kolizje są niezależne od importowanej elewacji.
+
+Test Canvas: wczytano CarConcept, Silver Sedan i Sky Tower; oba auta mają po cztery osobne koła z wyznaczonymi osiami. Symulacja 2400 kroków ruchu ulicznego nie wykryła nakładania się obrysów. Nie udało się potwierdzić renderowania WebGL ani działania animowanych postaci w środowisku testowym; test wykonano w osadzonym podglądzie, z danymi modeli podanymi z plików.
+
+--- HISTORIA I LICENCJE ---
+
+BUSINESS CITY 3D — 12.5
+
+Rozpakuj cały folder. Uruchom index.html w Chrome lub Edge przy włączonym internecie. tryb_zgodnosci.html wymusza Canvas. Nie otwieraj HTML wewnątrz ZIP.
+
+Ruch uliczny: rzeczywiste modele CarConcept i Silver Sedan. Samochód gracza ma w WebGL 94 598 trójkątów; zachowano oryginalną geometrię karoserii, drzwi i szyb. Sportowe auta NPC wykorzystują osobną, lżejszą wersję modelu. W WebGL auta sportowe współdzielą CarConcept, w Canvas cały ruch uliczny wykorzystuje lżejszego sedana, a auto gracza osobny CarConcept. Warianty kolorystyczne są nakładane na materiały lakieru CarConcept oraz jasne neutralne obszary tekstury sedana; brak balonowych nadwozi. Model dostawczaka nie został pozyskany, więc do czasu importu nowego modelu zastępują go sedany. Slot dostawczaka pozostaje aktywny: po ręcznym imporcie GLB rzeczywiste dostawczaki pojawią się w ruchu. Zachowano możliwość wczytywania własnego GLB przez panel.
+Kuba: zachowano oryginalny model Casual Walker, maskę bluzy, dodano bardzo subtelne cieniowanie dolnej części twarzy imitujące zarost, poprawiono oświetlenie, położenie stóp i dodatki. Nie zmieniono geometrii twarzy ani fryzury w sposób radykalny. Model animowany nadal wymaga WebGL i dostępu do CDN. Zarost jest subtelnym cieniowaniem wierzchołków twarzy, nie nową teksturą włosów. Nie udało się przetestować wyglądu postaci w WebGL w środowisku testowym.
+
+Test Canvas: 7/7 punktów, wsiadanie i wysiadanie, 2400 kroków symulacji kolizji, brak wykrytych nakładających się obrysów. Nie jest to dowód braku wszystkich możliwych błędów w rzeczywistej grze.
+
+BUSINESS CITY 3D – 12.4
+
+Poprawka kolizji: obrysy prostokątne dostosowane do rozmiarów i obrotu modeli GLB, kontrola położenia w podkrokach, zatrzymywanie ruchu przed innymi autami i przy czerwonym świetle.
+Kuba: obniżony cień, dopasowanie stóp do nawierzchni, bliższa kamera, zachowanie wygładzonych normalnych siatki, dopracowane materiały i zaokrąglony plecak.
+Model animowany wymaga WebGL i dostępu do dekoderów CDN. Wygląd animowanego Kuby należy zweryfikować w Chrome.
+
+BUSINESS CITY 3D – 12.3
+
+Poprawka niewidocznej postaci: animacja szkieletowa jest obliczana przez CPU i rysowana jako zwykła teksturowana siatka; usunięto niestandardowy shader ubrania. Przy błędzie modelu przywracana jest postać proceduralna. W panelu Modele GLB można ręcznie wybrać podstawową postać bez przełączania grafiki całego miasta. Test animowanego GLB na komputerze użytkownika nadal wymagany.
+
+BUSINESS CITY 3D – 12.2
+
+1. Rozpakuj cały ZIP.
+2. Otwórz index.html w Chrome.
+3. W razie problemu otwórz tryb_zgodnosci.html.
+Wersja 12.2 poprawia precyzję shaderów i automatycznie przełącza na Canvas w razie błędu WebGL.
+Modele GLB są w assets; zachowaj ten folder.
+Tryb zgodności używa podstawowego modelu Kuby i uproszczonego renderowania tekstur. Pełny animowany Kuba wymaga WebGL oraz dostępu do CDN.
+Rozpakuj CAŁE archiwum przed otwarciem index.html. Nie otwieraj pliku wewnątrz ZIP ani w podglądzie ChatGPT. Nie przenoś samego index.html: potrzebuje folderu assets.
+
+BUSINESS CITY – prototyp 12.1
+Otwórz index.html w Chrome lub Edge. CarConcept, Silver Sedan i Sky Tower są w osobnych plikach w folderze assets. Nie trzeba importować ich ręcznie.
+Kuba (Casual Walker) wymaga WebGL i internetu do pobrania Three.js 0.160.1, Meshopt i dekodera KTX2/Basis z jsDelivr. W razie braku dekoderów pozostaje wcześniejszy model. Kolor bluzy jest nakładany podczas renderowania na siatkę z animacją; słuchawki podążają za kością szyi. Nie zmieniano oryginalnej tekstury twarzy.
+Tryb Canvas upraszcza kolory tekstur i siatki; dalekie auta pozostają proceduralne. Wbudowany sedan jest modelem statycznym, bez osobnej animacji kół. Zachowano dotychczasowe kolizje i punkty misji.
+Sterowanie WASD, G auto, F misja, H budynek, M mapa.
+CarConcept: Eric Chadwick / Darmstadt Graphics Group GmbH, 2024, CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ ; https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept . Zmiany: redukcja siatki, uproszczenie materiałów i części wnętrza.
+Casual Walker: tevy.dev, CC0 1.0, https://tevy.dev/models/casual-walker . Zmiany w grze: kolor ubrania i słuchawki.
+Silver Sedan i Modern Office Skyscraper: Mint, CC0 1.0, https://mint.gg/free-3d-models/silver-sedan-car ; https://mint.gg/free-3d-models/modern-office-skyscraper . Zmiany: uproszczenie siatki w Canvas.
+
+13.0: Oświetlenie kierunkowe i hemisferyczne, mapa cieni WebGL (opcjonalna, WEBGL_depth_texture), światła wnętrz, mapy metallic/roughness/AO jeśli są w GLB, mipmapy i anizotropia, poprawna transformacja normalnych. Canvas: uproszczone oświetlenie i kontaktowe cienie wnętrz. Parametr ?bez_cieni wyłącza mapę cieni.
+Dodatkowo: mapy normalnych jeśli GLB je zawiera i GPU obsługuje OES_standard_derivatives. Światło Kuby dopasowane do wnętrza.
+
+Aktualizacja 14.1: nowe tło i materiały wnętrz. Rozpakuj całe archiwum, uruchom index.html.

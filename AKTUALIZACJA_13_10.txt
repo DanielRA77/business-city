@@ -1,0 +1,1 @@
+13.10: wyprostowanie osi przednich kol samochodu gracza w GLB, osobne toczenie i skret oraz nierotujace zaciski hamulcowe. Nie zmieniono zasobow miasta ani postaci.

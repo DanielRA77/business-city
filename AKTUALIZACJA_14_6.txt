@@ -1,0 +1,6 @@
+14.6 — poprawki przed publikacją
+Obsada aktywnych spotkań: EventBox Maja i Lena; Coworking Maja i Lena; Centrum biznesu Maja i Lena; Victoria Capital Victoria, Maja i Lena; Promenada Maja i Lena; Sky Tower Victoria, Maja i Lena; Pizzeria Maja i Lena. Bohaterki nie podróżują z Kubą.
+Oryginalny ekran startowy z logo i tłem, następnie formularz zespołu przed wejściem do świata. Misja 1 bez ponownego ekranu tytułowego.
+Punktacja i budżet na nowym HUD. Auto oznaczone ikoną na minimapie i mapie. Zwiększona prędkość biegu. Usprawnione priorytety NPC, poprawione bryły wieżowców, narożniki chodników, rośliny i zróżnicowane wnętrza.
+Usunięty napis o trybie bez dźwięku; tekst awaryjny wyświetla się wyłącznie po błędzie filmu.
+Zmienione dźwięki syntetyczne, bez nagrań zewnętrznych. Klucz odpowiedzi i dziewięć filmów bez zmian.

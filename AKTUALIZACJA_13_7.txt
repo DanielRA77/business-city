@@ -1,0 +1,2 @@
+Nowe postacie: Jakub, Maja, Lena, Inwestorka (Victoria). 80 kości, 13 animacji na model. Tekstury głowy do 1024 px, pozostałe do 512 px, maski włosów zachowane. Usunięta pozioma trajektoria bioder z animacji; ruch sterowany przez silnik. Brak animacji Run w źródłach: Shift = szybszy krok. Cienie i optymalizacja 13.6 zachowane. Weryfikacja statyczna, test wizualny zależny od przeglądarki.
+[('Jakub', 43296128, 9146896, 13), ('Maja', 47652544, 11007672, 13), ('Lena', 59278580, 16884000, 13), ('Inwestorka', 37531684, 14876980, 13)]

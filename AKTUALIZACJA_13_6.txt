@@ -1,0 +1,2 @@
+Business City 3D 13.6
+Usunięto nieprzezroczyste pola imitujące cienie pod pojazdami, postaciami i meblami. Cienie 3D są domyślnie wyłączone we wszystkich presetach, dostępne na żądanie. Modele miasta pojawiają się partiami, wcześniej ładowane są główne budynki, palmy i sygnalizacja. Wnętrza są ładowane przy pierwszym wejściu. Pozostałe modele są zachowane.

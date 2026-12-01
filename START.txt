@@ -1,0 +1,24 @@
+BUSINESS CITY 3D 14.8 — wersja przedpremierowa
+
+1. Rozpakuj CAŁE archiwum do nowego folderu.
+2. Uruchom index.html w Chrome lub Edge. W razie problemów z WebGL otwórz tryb_zgodnosci.html.
+3. Na ekranie startowym wybierz Rozpocznij grę, a następnie uzupełnij dane zespołu (lub graj bez danych). Podążaj za aktywnym celem. Przy wejściu naciśnij H lub F, następnie podejdź do rozmówcy i naciśnij F. Na promenadzie F uruchamia misję bez wchodzenia do lokalu.
+4. Zatwierdzenie prawidłowej decyzji odblokowuje kolejny cel i automatycznie przywraca widok miasta. Błędna decyzja odbiera życie. Po pięciu błędach następuje restart bieżącej rozgrywki z zachowaniem statystyk sesji.
+5. Biblioteka spółek oraz Raport / PDF są dostępne z górnego paska. Po zakończeniu sześciu misji jedź do pizzerii, aby zobaczyć finał.
+6. Ustawienia i zapis postępu działają lokalnie, o ile przeglądarka zezwala na localStorage. Nowy zespół czyści zapis tej wersji, nie zapis 1.7.1.
+7. Publikacja: wgraj zawartość rozpakowanego folderu do repozytorium GitHub Pages, zachowując podkatalogi assets, models i misje. Filmów nie wgrywaj jako jednego ZIP. Nie publikowano automatycznie.
+
+Zachowano oryginalną logikę, bibliotekę, punktację, efekty dźwiękowe oraz 9 filmów z poprzedniej rozgrywki. Muzyka tła pozostaje wyłączona, podobnie jak automatyczne cienie 3D. Renderowanie świata jest wstrzymywane przy otwartym panelu misji, bibliotece i raporcie.
+
+Test integracyjny wykonano w przeglądarce przy osadzonych skryptach i bez renderowania świata; sprawdzono przejście sześciu misji, błędną decyzję, zmianę punktów i celu, finał, bibliotekę i raport. Nie zweryfikowano odtwarzania MP4, zapisu po ponownym uruchomieniu, grafiki WebGL ani rzeczywistych FPS na komputerze użytkownika. W 14.4 dodano osobny proceduralny bieg Jakuba; jego wygląd wymaga testu WebGL.
+
+Wersja 14.3: po uruchomieniu poczekaj na ekran ładowania. Przy pierwszym wejściu do wnętrza pojawia się osobny ekran; wczytane zasoby pozostają w pamięci. Przy błędach zasobów można ponowić ładowanie lub kontynuować z uproszczeniami.
+
+Wersja 14.4: Shift podczas ruchu na ulicy uruchamia bieg. Dźwięki otoczenia reguluj na górnym pasku; gra wycisza je podczas misji. Szczegółowa instrukcja publikacji w README.md.
+
+14.5: Na telefonie zalecany poziomy ekran. Bieg: przytrzymaj Bieg i kierunek jednocześnie na ulicy. Hamulec pojawia się w samochodzie. Menu zawiera bibliotekę, raport, grafikę i dźwięk. Automatyczny profil Mobilna ogranicza koszt WebGL.
+
+
+14.8: Obsada spotkań zgodna z listą użytkownika, formularz zespołu przed rozpoczęciem poruszania się po mieście, filmy dopiero w miejscu misji. Zmienione HUD, oznaczenie auta, bieg i dźwięki syntetyczne. Naprawione bryły panoramy i narożniki chodników, wycofane luźne rośliny z przejść, uzupełnione dekoracje wnętrz. Ustawienia techniczne dostępne pod ikoną ⚙; na telefonie w Menu. Testy logiki i układu przeprowadzane bez rzeczywistego odtwarzania grafiki WebGL i audio.
+
+W 14.8 zapis testowy ze starszych wersji nie przechodzi. Gra rozpoczyna się ekranem tytułowym, danymi zespołu, ładowaniem i filmem intro. Stan jest zapisywany w bieżącej karcie; zapisz raport przed zamknięciem.

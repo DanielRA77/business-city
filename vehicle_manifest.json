@@ -1,0 +1,90 @@
+[
+  {
+    "key": "retro_city_car",
+    "file": "retro-city-car.glb",
+    "gpu": 29712,
+    "wheels": 4,
+    "original": 115393,
+    "cpu": 3675
+  },
+  {
+    "key": "muscle_coupe",
+    "file": "muscle-coupe.glb",
+    "gpu": 31958,
+    "wheels": 4,
+    "original": 140620,
+    "cpu": 2894
+  },
+  {
+    "key": "rear_engine_sports_coupe",
+    "file": "rear-engine-sports-coupe.glb",
+    "gpu": 30303,
+    "wheels": 4,
+    "original": 130463,
+    "cpu": 4157
+  },
+  {
+    "key": "luxury_suv",
+    "file": "luxury-suv.glb",
+    "gpu": 41118,
+    "wheels": 4,
+    "original": 157159,
+    "cpu": 3734
+  },
+  {
+    "key": "boxy_off_roader",
+    "file": "boxy-off-roader.glb",
+    "gpu": 50846,
+    "wheels": 4,
+    "original": 176380,
+    "cpu": 4139
+  },
+  {
+    "key": "luxury_limousine",
+    "file": "luxury-limousine.glb",
+    "gpu": 33519,
+    "wheels": 4,
+    "original": 151956,
+    "cpu": 3662
+  },
+  {
+    "key": "sport_sedan",
+    "file": "sport-sedan.glb",
+    "gpu": 36510,
+    "wheels": 4,
+    "original": 143045,
+    "cpu": 2957
+  },
+  {
+    "key": "executive_sedan",
+    "file": "executive-sedan.glb",
+    "gpu": 32442,
+    "wheels": 4,
+    "original": 137812,
+    "cpu": 3066
+  },
+  {
+    "key": "blue_pickup_truck",
+    "file": "blue-pickup-truck.glb",
+    "gpu": 18960,
+    "wheels": 0,
+    "original": 18960,
+    "cpu": 2562
+  },
+  {
+    "key": "black_suv",
+    "file": "black-suv.glb",
+    "gpu": 19974,
+    "wheels": 4,
+    "original": 19974,
+    "cpu": 2704
+  },
+  {
+    "key": "hot_hatchback",
+    "file": "hot-hatchback.glb",
+    "gpu": 36692,
+    "wheels": 4,
+    "original": 143168,
+    "cpu": 2633
+  }
+]

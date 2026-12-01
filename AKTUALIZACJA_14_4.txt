@@ -1,0 +1,1 @@
+14.4 — wersja przedpremierowa. Dodano proceduralny cykl Run (0,8 s) do GLB Jakuba, Shift na ulicy, dźwięki miasta z głośnością i wyciszaniem podczas misji, oryginalną grafikę i logo na ekranie ładowania, README do publikacji i .nojekyll. Zachowano wszystkie misje, filmy, poprzednią animację chodu i ustawienia grafiki. Pełny test WebGL, dźwięku i publikacji pozostaje do wykonania.

@@ -1,0 +1,1 @@
+14.5 – Sterowanie mobilne, bieg na ulicy, menu, tryb Mobilna, responsywne misje. Bez zmian fabuły, filmów i desktopowego sterowania. Test na rzeczywistych urządzeniach pozostaje konieczny.

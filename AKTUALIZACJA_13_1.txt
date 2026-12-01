@@ -1,0 +1,3 @@
+BUSINESS CITY 13.1
+Aktualizacja tekstur ulic. Rozpakuj do folderu 13.0 i zastąp pliki.
+WebGL: cztery tekstury Poly Haven (CC0), mapy diffuse, normal, ARM. Canvas: uśrednione kolory.

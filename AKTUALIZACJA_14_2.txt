@@ -1,0 +1,5 @@
+Business City 3D 14.2 – integracja rozgrywki
+Wersja 14.1 + oryginalny silnik gry o spółkach 1.7.1, 9 filmów, biblioteka, 6 decyzji, finał, raport.
+Rozpakuj całość, uruchom index.html. F przy celu z wejściem otwiera lokal; podejdź do rozmówcy i naciśnij F. F na promenadzie uruchamia misję bezpośrednio. Poprawna decyzja wraca do miasta i wyznacza kolejny cel. Biblioteka i raport dostępne z HUD.
+Nowy zapis lokalny (nie importuje sesji 1.7.1).
+Brak dedykowanej animacji Run – szybki chód pozostawiono. Cienie wyłączone domyślnie.

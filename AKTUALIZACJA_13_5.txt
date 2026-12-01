@@ -1,0 +1,9 @@
+BUSINESS CITY 3D 13.5 – korekty miasta
+
+Pełna paczka na bazie 13.4. Otwórz index.html po rozpakowaniu.
+- Nowa sygnalizacja traffic-light.glb (WebGL), rzeczywiste soczewki, cykl zgodny z ruchem aut, uproszczona wersja Canvas.
+- Smukłe latarnie LED wykonane proceduralnie na podstawie typu przesłanego modelu (kompresja Meshopt/KTX2 nieobsługiwana w obecnym importerze). Oba modele Tevy zachowane w models.
+- Usunięcie kafelków GPS i sztucznych kolorowych prostokątów na jezdni; GPS nadal na minimapie i etykiecie celu.
+- Automaty przesunięte przy elewacje, kontrola obrysu stałych obiektów na chodniku i odsunięcie od przejść.
+- Obniżenie kratek ściekowych, likwidacja odstających spoin i wypełnienie przerwy przy krawężnikach.
+- Korekta punktów startowych aut i linii zatrzymania; zachowane tryby wydajności 13.4.

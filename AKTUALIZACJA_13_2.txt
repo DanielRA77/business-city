@@ -1,0 +1,5 @@
+BUSINESS CITY 3D – 13.2 (poprawka przygotowawcza)
+
+Zmiany: proceduralne wykończenie istniejących podłóg (deski, płytki/kamień), subtelne odbicia od światła we wnętrzach, przyciemnienie styku podłogi ze ścianą, nieco szerszy filtr cieni miasta, wyłączenie różowej mgły w pomieszczeniach. Canvas: przyciemnienie przy ścianach. Nie dodano jeszcze docelowych tekstur wnętrz ani modeli wyposażenia i postaci; wymagają plików źródłowych. Mechanika i zasoby 13.1 zachowane.
+
+Rozpakuj poprawkę do folderu Business_City_13_1, obok folderu assets. Zastąp index.html i tryb_zgodnosci.html.

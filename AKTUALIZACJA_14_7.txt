@@ -1,0 +1,9 @@
+BUSINESS CITY 14.7
+- Nowa niezależna sesja w karcie; zapis testowy 14.6 nie przechodzi.
+- Ekran tytułowy, formularz, ładowanie, intro 01, świat 3D. Film 02 wyłącznie w misji 1.
+- Ponawianie ładowania, dokładne komunikaty o błędach zasobów, zachowane modele zastępcze na żądanie.
+- Nowe proceduralne brzmienie kroków i silnika oraz sygnał sukcesu.
+- Dodatkowe funkcjonalne strefy wnętrz, korekta chodników, roślin i panoramy.
+- Szybszy bieg, zwiększony zasięg pełnych modeli NPC.
+- Test funkcjonalny bez WebGL: intro [1], misje [2],[3],[4],[5,6],[7],[8], finał [9], 30 pkt i 5 żyć; 206 GLB sprawdzonych statycznie.
+- WebGL i odsłuch do sprawdzenia na urządzeniu docelowym.

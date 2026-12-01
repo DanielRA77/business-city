@@ -1,0 +1,167 @@
+[
+  {
+    "key": "coffeetable",
+    "source": "round-coffee-table.glb",
+    "label": "Stolik kawowy",
+    "original": 19892,
+    "size": [
+      1.8942344188690186,
+      0.8711563348770142,
+      1.8943644762039185
+    ],
+    "gpu": 9500,
+    "bytes_gpu": 389752,
+    "cpu": 1150,
+    "bytes_cpu": 64008
+  },
+  {
+    "key": "deskchair",
+    "source": "office-desk-chair.glb",
+    "label": "Fotel biurowy",
+    "original": 19374,
+    "size": [
+      1.2434762716293335,
+      1.9017117023468018,
+      1.1084123849868774
+    ],
+    "gpu": 9500,
+    "bytes_gpu": 482480,
+    "cpu": 1150,
+    "bytes_cpu": 86964
+  },
+  {
+    "key": "diningtable",
+    "source": "oak-dining-table.glb",
+    "label": "Stół dębowy",
+    "original": 19520,
+    "size": [
+      1.905131459236145,
+      0.8750829696655273,
+      1.0614150762557983
+    ],
+    "gpu": 9499,
+    "bytes_gpu": 470704,
+    "cpu": 1150,
+    "bytes_cpu": 64636
+  },
+  {
+    "key": "diningchair",
+    "source": "oak-dining-chair.glb",
+    "label": "Krzesło dębowe",
+    "original": 19020,
+    "size": [
+      0.9663728475570679,
+      1.8974307775497437,
+      1.228951334953308
+    ],
+    "gpu": 9500,
+    "bytes_gpu": 531964,
+    "cpu": 1150,
+    "bytes_cpu": 76828
+  },
+  {
+    "key": "graysofa",
+    "source": "modern-gray-sofa.glb",
+    "label": "Sofa szara",
+    "original": 19360,
+    "size": [
+      1.8936433792114258,
+      0.7757535576820374,
+      0.8485395908355713
+    ],
+    "gpu": 9499,
+    "bytes_gpu": 495548,
+    "cpu": 1149,
+    "bytes_cpu": 87744
+  },
+  {
+    "key": "midchair",
+    "source": "mid-century-modern-armchair.glb",
+    "label": "Fotel designerski",
+    "original": 18642,
+    "size": [
+      1.6080739498138428,
+      1.8997513055801392,
+      1.7747912406921387
+    ],
+    "gpu": 9500,
+    "bytes_gpu": 522936,
+    "cpu": 1149,
+    "bytes_cpu": 90048
+  },
+  {
+    "key": "leatherchair",
+    "source": "leather-armchair.glb",
+    "label": "Fotel skórzany",
+    "original": 18732,
+    "size": [
+      1.8980536460876465,
+      1.171198844909668,
+      1.5763353109359741
+    ],
+    "gpu": 9500,
+    "bytes_gpu": 452588,
+    "cpu": 1149,
+    "bytes_cpu": 73636
+  },
+  {
+    "key": "recliner",
+    "source": "fabric-recliner-chair.glb",
+    "label": "Fotel wypoczynkowy",
+    "original": 19108,
+    "size": [
+      1.7966567277908325,
+      1.879335641860962,
+      1.893725872039795
+    ],
+    "gpu": 9500,
+    "bytes_gpu": 440972,
+    "cpu": 1150,
+    "bytes_cpu": 78140
+  },
+  {
+    "key": "loveseat",
+    "source": "fabric-loveseat.glb",
+    "label": "Sofa dwuosobowa",
+    "original": 19322,
+    "size": [
+      1.8985662460327148,
+      1.136345624923706,
+      1.1456087827682495
+    ],
+    "gpu": 9500,
+    "bytes_gpu": 399560,
+    "cpu": 1150,
+    "bytes_cpu": 70588
+  },
+  {
+    "key": "drawers",
+    "source": "chest-of-drawers.glb",
+    "label": "Komoda",
+    "original": 18514,
+    "size": [
+      1.3768343925476074,
+      1.8772300481796265,
+      1.1654390096664429
+    ],
+    "gpu": 9499,
+    "bytes_gpu": 526940,
+    "cpu": 1150,
+    "bytes_cpu": 82796
+  },
+  {
+    "key": "wardrobe",
+    "source": "bedroom-wardrobe.glb",
+    "label": "Szafa",
+    "original": 19492,
+    "size": [
+      1.1322319507598877,
+      1.899574875831604,
+      0.512148916721344
+    ],
+    "gpu": 9500,
+    "bytes_gpu": 482660,
+    "cpu": 1150,
+    "bytes_cpu": 67196
+  }
+]

@@ -1,0 +1,93 @@
+[
+  {
+    "key": "skyglass",
+    "label": "Szklany biurowiec Tokyo",
+    "source": "tokyo-highrise-glass-office-tower-kit.glb",
+    "size": [
+      48.36000061035156,
+      170.0,
+      45.68000030517578
+    ],
+    "original_triangles": 7412,
+    "triangles": 36,
+    "bytes": 26808,
+    "geometry": "closed contiguous tiers"
+  },
+  {
+    "key": "skygrid",
+    "label": "Biurowiec z regularną elewacją",
+    "source": "tokyo-highrise-grid-facade-tower-kit.glb",
+    "size": [
+      58.00400161743164,
+      160.34999695420265,
+      47.98200035095215
+    ],
+    "original_triangles": 8356,
+    "triangles": 36,
+    "bytes": 30644,
+    "geometry": "closed contiguous tiers"
+  },
+  {
+    "key": "skymixed",
+    "label": "Wieżowiec z podestem",
+    "source": "tokyo-highrise-mixeduse-podium-tower-kit.glb",
+    "size": [
+      43.29999923706055,
+      148.40199279785156,
+      39.04799842834473
+    ],
+    "original_triangles": 12092,
+    "triangles": 48,
+    "bytes": 46160,
+    "geometry": "closed contiguous tiers"
+  },
+  {
+    "key": "skyoffice",
+    "label": "Biurowiec Office Tower",
+    "source": "office-tower-light.glb",
+    "size": [
+      24.0,
+      70.00807189941406,
+      25.550000190734863
+    ],
+    "original_triangles": 16517,
+    "triangles": 36,
+    "bytes": 68540,
+    "geometry": "closed contiguous tiers"
+  },
+  {
+    "key": "skyspire",
+    "label": "Wieżowiec z iglicą",
+    "source": "skyscraper-light.glb",
+    "size": [
+      38.995094299316406,
+      116.89535011677071,
+      37.0
+    ],
+    "original_triangles": 11464,
+    "triangles": 60,
+    "bytes": 63092,
+    "geometry": "closed contiguous tiers"
+  },
+  {
+    "key": "floorcarpet",
+    "label": "Wykładzina",
+    "source": "Carpet004_1K-PNG.zip",
+    "triangles": 2,
+    "bytes": 423972
+  },
+  {
+    "key": "wallwalnut",
+    "label": "Orzech",
+    "source": "smoked_walnut_veneer_1k.gltf.zip",
+    "triangles": 2,
+    "bytes": 137716
+  },
+  {
+    "key": "wallconcrete",
+    "label": "Beton architektoniczny",
+    "source": "concrete_slab_wall_02_1k.gltf.zip",
+    "triangles": 2,
+    "bytes": 155488
+  }
+]

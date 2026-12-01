@@ -1,0 +1,365 @@
+[
+  {
+    "key": "palm",
+    "source": "coconut-palm-tree.glb",
+    "original": 19584,
+    "gpu": 9499,
+    "bytes_gpu": 704896,
+    "cpu": 1049,
+    "bytes_cpu": 108076
+  },
+  {
+    "key": "bench",
+    "source": "wooden-park-bench.glb",
+    "original": 19764,
+    "gpu": 8500,
+    "bytes_gpu": 478328,
+    "cpu": 850,
+    "bytes_cpu": 91408
+  },
+  {
+    "key": "streetlamp",
+    "source": "street-lamp-v1-lod0.glb (wzorzec, źródło w models)",
+    "original": 20338,
+    "gpu": 0,
+    "bytes_gpu": 0,
+    "cpu": 0,
+    "bytes_cpu": 0,
+    "implementation": "procedural lightweight LED streetlight"
+  },
+  {
+    "key": "planterbox",
+    "source": "planter_box_03_1k.gltf.zip",
+    "original": 13112,
+    "gpu": 6500,
+    "bytes_gpu": 451936,
+    "cpu": 800,
+    "bytes_cpu": 93508
+  },
+  {
+    "key": "shrub",
+    "source": "shrub_01_1k.gltf.zip",
+    "original": 156012,
+    "gpu": 2784,
+    "bytes_gpu": 261556,
+    "cpu": 293,
+    "bytes_cpu": 62392
+  },
+  {
+    "key": "fern",
+    "source": "fern_02_1k.gltf.zip",
+    "original": 784,
+    "gpu": 784,
+    "bytes_gpu": 114044,
+    "cpu": 350,
+    "bytes_cpu": 43344
+  },
+  {
+    "key": "flowers",
+    "source": "celandine_01_1k.gltf.zip",
+    "original": 622,
+    "gpu": 622,
+    "bytes_gpu": 163124,
+    "cpu": 118,
+    "bytes_cpu": 57564
+  },
+  {
+    "key": "searsia",
+    "source": "searsia_lucida_1k.gltf.zip",
+    "original": 6302,
+    "gpu": 4499,
+    "bytes_gpu": 770964,
+    "cpu": 649,
+    "bytes_cpu": 198568
+  },
+  {
+    "key": "didelta",
+    "source": "didelta_spinosa_1k.gltf.zip",
+    "original": 38888,
+    "gpu": 3999,
+    "bytes_gpu": 335156,
+    "cpu": 599,
+    "bytes_cpu": 92428
+  },
+  {
+    "key": "modernbench",
+    "source": "modular_street_seating_1k.gltf.zip",
+    "original": 12500,
+    "gpu": 5997,
+    "bytes_gpu": 821104,
+    "cpu": 799,
+    "bytes_cpu": 202504
+  },
+  {
+    "key": "drain",
+    "source": "cast-iron-storm-drain-grate.glb",
+    "original": 19674,
+    "gpu": 3499,
+    "bytes_gpu": 236228,
+    "cpu": 349,
+    "bytes_cpu": 43112
+  },
+  {
+    "key": "treegrate",
+    "source": "cast-iron-tree-grate.glb",
+    "original": 19040,
+    "gpu": 3500,
+    "bytes_gpu": 212100,
+    "cpu": 350,
+    "bytes_cpu": 46800
+  },
+  {
+    "key": "steelbollard",
+    "source": "steel-street-bollard.glb",
+    "original": 19088,
+    "gpu": 3000,
+    "bytes_gpu": 172436,
+    "cpu": 349,
+    "bytes_cpu": 35384
+  },
+  {
+    "key": "barricade",
+    "source": "striped-road-barricade.glb",
+    "original": 19224,
+    "gpu": 5500,
+    "bytes_gpu": 350304,
+    "cpu": 700,
+    "bytes_cpu": 82324
+  },
+  {
+    "key": "trafficlight",
+    "source": "traffic-light.glb",
+    "original": 8380,
+    "gpu": 8380,
+    "bytes_gpu": 461680,
+    "cpu": 0,
+    "bytes_cpu": 0,
+    "implementation": "WebGL original GLB, Canvas procedural fallback"
+  },
+  {
+    "key": "greendumpster",
+    "source": "green-metal-dumpster.glb",
+    "original": 19462,
+    "gpu": 6000,
+    "bytes_gpu": 373756,
+    "cpu": 649,
+    "bytes_cpu": 74996
+  },
+  {
+    "key": "hydrant",
+    "source": "red-fire-hydrant.glb",
+    "original": 19368,
+    "gpu": 6000,
+    "bytes_gpu": 427752,
+    "cpu": 699,
+    "bytes_cpu": 98444
+  },
+  {
+    "key": "postbox",
+    "source": "cylindrical-pillar-post-box.glb",
+    "original": 19440,
+    "gpu": 5500,
+    "bytes_gpu": 303612,
+    "cpu": 699,
+    "bytes_cpu": 63864
+  },
+  {
+    "key": "coinmeter",
+    "source": "coin-parking-meter.glb",
+    "original": 18544,
+    "gpu": 5000,
+    "bytes_gpu": 273536,
+    "cpu": 649,
+    "bytes_cpu": 52024
+  },
+  {
+    "key": "manhole",
+    "source": "manhole-cover.glb",
+    "original": 640,
+    "gpu": 640,
+    "bytes_gpu": 44828,
+    "cpu": 56,
+    "bytes_cpu": 24224
+  },
+  {
+    "key": "utilitypole",
+    "source": "utility-pole.glb",
+    "original": 1296,
+    "gpu": 1296,
+    "bytes_gpu": 95700,
+    "cpu": 170,
+    "bytes_cpu": 44004
+  },
+  {
+    "key": "vending",
+    "source": "vending-machine.glb",
+    "original": 1622,
+    "gpu": 1622,
+    "bytes_gpu": 131092,
+    "cpu": 106,
+    "bytes_cpu": 41772
+  },
+  {
+    "key": "bicycle",
+    "source": "bicycle.glb",
+    "original": 10836,
+    "gpu": 1358,
+    "bytes_gpu": 56796,
+    "cpu": 235,
+    "bytes_cpu": 20960
+  },
+  {
+    "key": "bollard",
+    "source": "street-bollard.glb",
+    "original": 648,
+    "gpu": 648,
+    "bytes_gpu": 37956,
+    "cpu": 96,
+    "bytes_cpu": 14136
+  },
+  {
+    "key": "roadbarrier",
+    "source": "road-barrier.glb",
+    "original": 676,
+    "gpu": 676,
+    "bytes_gpu": 61240,
+    "cpu": 116,
+    "bytes_cpu": 32316
+  },
+  {
+    "key": "roadworks",
+    "source": "road-works-sign.glb",
+    "original": 382,
+    "gpu": 382,
+    "bytes_gpu": 41648,
+    "cpu": 93,
+    "bytes_cpu": 25320
+  },
+  {
+    "key": "streetname",
+    "source": "street-name-sign.glb",
+    "original": 850,
+    "gpu": 850,
+    "bytes_gpu": 71904,
+    "cpu": 152,
+    "bytes_cpu": 22904
+  },
+  {
+    "key": "speedlimit",
+    "source": "speed-limit-sign.glb",
+    "original": 830,
+    "gpu": 830,
+    "bytes_gpu": 63012,
+    "cpu": 112,
+    "bytes_cpu": 30492
+  },
+  {
+    "key": "yield",
+    "source": "yield-sign.glb",
+    "original": 250,
+    "gpu": 250,
+    "bytes_gpu": 31700,
+    "cpu": 98,
+    "bytes_cpu": 22808
+  },
+  {
+    "key": "stopsign",
+    "source": "stop-sign.glb",
+    "original": 317,
+    "gpu": 317,
+    "bytes_gpu": 37452,
+    "cpu": 109,
+    "bytes_cpu": 25216
+  },
+  {
+    "key": "litterbin",
+    "source": "litter-bin.glb",
+    "original": 3716,
+    "gpu": 1990,
+    "bytes_gpu": 59892,
+    "cpu": 124,
+    "bytes_cpu": 5712
+  },
+  {
+    "key": "dumpster",
+    "source": "dumpster.glb",
+    "original": 1064,
+    "gpu": 1064,
+    "bytes_gpu": 52936,
+    "cpu": 112,
+    "bytes_cpu": 8312
+  },
+  {
+    "key": "wheeliebin",
+    "source": "wheelie-bin.glb",
+    "original": 836,
+    "gpu": 680,
+    "bytes_gpu": 25512,
+    "cpu": 100,
+    "bytes_cpu": 8940
+  },
+  {
+    "key": "busstop",
+    "source": "bus-stop.glb",
+    "original": 2021,
+    "gpu": 2021,
+    "bytes_gpu": 179928,
+    "cpu": 315,
+    "bytes_cpu": 102688
+  },
+  {
+    "key": "yacht",
+    "source": "luxury-motor-yacht.glb",
+    "original": 19376,
+    "gpu": 12000,
+    "bytes_gpu": 707616,
+    "cpu": 1050,
+    "bytes_cpu": 100952
+  },
+  {
+    "key": "trashcan",
+    "source": "metal-street-trash-can.glb",
+    "original": 19156,
+    "gpu": 5499,
+    "bytes_gpu": 301836,
+    "cpu": 650,
+    "bytes_cpu": 61292
+  },
+  {
+    "key": "parkingmeter",
+    "source": "parking-meter.glb",
+    "original": 635,
+    "gpu": 635,
+    "bytes_gpu": 44432,
+    "cpu": 56,
+    "bytes_cpu": 14528
+  },
+  {
+    "key": "loftblock",
+    "source": "modular_factory_facade_1k.gltf.zip",
+    "modules": [
+      "wall_window_centered_large_01",
+      "window_centered_large_01",
+      "wall_door_centered_large_01",
+      "door_centered_large_01"
+    ],
+    "gpu": 26238,
+    "bytes_gpu": 1929844,
+    "cpu": 4770,
+    "bytes_cpu": 481152
+  },
+  {
+    "key": "urbanblock",
+    "source": "modular_urban_apartments_facade_1k.gltf.zip",
+    "modules": [
+      "wall_window_centered_large_01",
+      "window_centered_large_01",
+      "wall_door_centered_large_01",
+      "door_centered_large_01"
+    ],
+    "gpu": 26623,
+    "bytes_gpu": 1490176,
+    "cpu": 3720,
+    "bytes_cpu": 263508
+  }
+]

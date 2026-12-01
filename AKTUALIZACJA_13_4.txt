@@ -1,0 +1,1 @@
+13.4 – optymalizacja wydajności. Domyślnie Płynność: rozdzielczość sceny 62%, maks. 2 pobliskie animowane modele uliczne, lekkie modele zastępcze, mapa cieni wyłączona, licznik FPS. Przycisk Grafika pozwala zmienić profil. Cienie można włączyć osobno. Zachowano wszystkie zasoby i mechanizmy. Nie zmieniono trybu zgodności na domyślny.

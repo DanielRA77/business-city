@@ -1,0 +1,44 @@
+BUSINESS CITY – OD ZERA DO IMPERIUM
+Wersja 1.7.1 do testów prowadzącego
+
+URUCHOMIENIE
+1. Rozpakuj całe archiwum ZIP do jednego folderu.
+2. Otwórz index.html w Chrome lub Edge. Nie otwieraj pliku bezpośrednio wewnątrz ZIP.
+3. Do publikacji na GitHub Pages wgraj zawartość rozpakowanego folderu (index.html, data.js, game.js, upgrade.css, assets/ i filmy/) do jednego katalogu repozytorium i uruchom Pages. Nie wgrywaj samego ZIP.
+4. Gra zapisuje postęp lokalnie w przeglądarce (jeżeli ta zezwala). Ustawienia -> Rozpocznij nową grę usuwa zapis bieżącej grupy. Gra nie wysyła danych uczniów i nie wymaga logowania.
+
+NAGRANIA
+Wszystkie dziewięć plików z ostatniego kompletu przesłanego przez prowadzącego jest w folderze filmy/ (nazwy dostosowano do gry). Pliki zachowano bez zmian obrazu i dźwięku. Ustawienia pozwalają wskazać inny plik tymczasowo.
+
+MECHANIKA DLA PROWADZĄCEGO (nie udostępniać jako instrukcji uczniom)
+Sześć misji decyzyjnych, dziewięć scen. Uczniowie przesuwają karty między strefą Na radarze i Odrzucone. Wszystkie karty można odrzucać i przywracać w każdej misji. Po zatwierdzeniu właściwego zestawu uruchamia się następne nagranie. Błędne zatwierdzenie kosztuje jedną z pięciu gwiazdek wspólnych dla całej gry. Po utracie ostatniej pojawia się MISSION FAILED, a po 6 sekundach (lub kliknięciu przycisku) następuje restart od intro. Statystyki sesji pozostają; nowe pięć żyć jest dostępne. Biblioteka obejmuje osiem spółek i 15 kryteriów, pozwala porównywać od jednej do czterech form. Raport pokazuje czas całej sesji, liczbę błędów, restartów i prób w misjach; można go wydrukować lub zapisać jako PDF w oknie drukowania.
+
+Przyjęte założenie scenariuszowe: budżet 8 000 zł, po deklaracji Victorii 58 000 zł; zespół ma zapewnić pełne pokrycie minimalnego kapitału w dostępnych środkach, bez przyszłych wpłat i bez aportu sprzętu. To kryterium biznesowe misji, a nie twierdzenie o konieczności pokrycia całego kapitału przed rejestracją S.A. lub S.K.A. Wszyscy przyszli wspólnicy są osobami fizycznymi. Po scenie o bankructwie żaden nie chce odpowiadać bez ograniczeń z samego tytułu bycia wspólnikiem; nie tworzą osobnego komplementariusza. Scena ostatnia wymaga bezpośredniego uzyskania praw właścicielskich za pracę.
+
+Klucz:
+1 – odrzucenie partnerskiej (brak wolnych zawodów).
+2 – dodatkowo odrzucenie S.K.A. i S.A. z powodu budżetu przy przyjętym założeniu.
+3 – dodatkowo odrzucenie cywilnej (kontrakt we własnym imieniu).
+4 – przywrócenie S.K.A. (58 000 zł wystarcza do pokrycia 50 000 zł); S.A. nadal nie spełnia założenia.
+5 – odrzucenie jawnej, komandytowej i komandytowo-akcyjnej ze względu na nieograniczoną odpowiedzialność co najmniej jednego wspólnika.
+6 – odrzucenie sp. z o.o.; wybór P.S.A. z uwagi na możliwość objęcia akcji za pracę/usługi.
+
+Podstawy prawne materiału: Kodeks spółek handlowych (https://eli.gov.pl/eli/DU/2024/18/ogl), Kodeks cywilny (https://eli.gov.pl/eli/DU/1964/93/ogl). Biblioteka ma uproszczone opisy bez odesłań do systemów rejestracji.
+
+TESTY
+Przed lekcją sprawdź odtwarzanie filmów, dźwięk oraz zapis postępu w docelowej przeglądarce. Na małych ekranach tabela przewija się wewnątrz panelu; pierwsza kolumna pozostaje widoczna. Tytuł BUSINESS CITY wykorzystuje zatwierdzone kolorowe logo z wersji 1.3. Biblioteka i pozostałe elementy korzystają z czytelnych krojów systemowych. Nie trzeba instalować czcionek.
+
+NOWOŚCI
+Animowane tło wykorzystuje istniejący film intro. Na małych ekranach i przy preferencji ograniczonego ruchu stosowane jest statyczne tło. Krótkie efekty dźwiękowe są syntetyzowane lokalnie. Muzyka w tle została usunięta. Dźwięk filmów pozostaje bez zmian. Przycisk Dźwięk pozwala wyłączyć efekty gry, a dźwięk filmu reguluje odtwarzacz. Minimapa przedstawia fikcyjną, schematyczną trasę fabularną. Nowa wersja używa nowego klucza zapisu; pierwsze uruchomienie zaczyna nową sesję.
+
+WERSJA 1.5 – EKIPY I PUNKTY
+Wszystkie pola rejestracji ekipy są dobrowolne. Można rozpocząć bez danych i dopisać je później. Dane nie są nigdzie wysyłane. Automatyczny zapis obejmuje ekipę i rozgrywkę. Opcja Nowy zespół czyści zapis bieżącej sesji po potwierdzeniu; najpierw należy zapisać raport, jeśli jest potrzebny. Raport/PDF jest dostępny również przed finałem. Punktacja bieżącej gry: 5 punktów za zaliczoną misję, minus 1 za błędne zatwierdzenie, minimum 0, maksimum 30. Po utracie pięciu żyć nowa rozgrywka zaczyna się z 0 punktów i 5 życiami; poprzednie błędy i restarty pozostają tylko w statystykach sesji. Rangi: Rookie 0–17, Entrepreneur 18–23, CEO 24–26, Business Mogul 27–29, Business Legend 30. Wersja 1.5 używa osobnego zapisu; pierwsze uruchomienie zaczyna nową sesję. Aktualizacja zawiera tylko zmienione pliki, nie nadpisuje filmów ani grafik.
+
+WERSJA 1.6 – EKRAN STARTOWY I DŹWIĘK
+Ekran startowy korzysta z ostrej statycznej panoramy miasta bez nakładania filmu. Podczas gry animowane tło działa jak wcześniej. Muzyka gry została usunięta; krótkie efekty i oryginalny dźwięk nagrań pozostają. Klucz zapisu jest taki sam jak w wersji 1.5 (w tym samym folderze/adresie).
+
+WERSJA 1.7.1 – ODPRAWY I ANIMACJE
+Po zakończeniu głównej sekwencji filmów danej misji automatycznie otwiera się odprawa w postaci ekranu laptopa. Można ją ponownie wyświetlić na ekranie misji. Informacje i wskazówki pozostały na ekranie głównym i są większe. Biblioteka wyjaśnia role komplementariusza, komandytariusza i akcjonariusza, sumę komandytową oraz pokazuje przykład liczbowy odpowiedzialności. Animacje są krótkie, respektują ustawienie ograniczenia ruchu. Muzyka pozostaje wyłączona, filmy bez zmian. Klucz zapisu pozostał zgodny z v1.5–1.6 (w tym samym folderze/adresie). Przy uruchomieniu z nowego folderu zapis może być osobny.
+
+POPRAWKA 1.7.1
+Niezależny identyfikator zapisu: pierwsze uruchomienie tej wersji zaczyna nową sesję. Starsze zapisy nie są usuwane. Następne uruchomienia wersji 1.7.1 przywracają jej własny postęp.

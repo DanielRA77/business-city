@@ -1,0 +1,426 @@
+[
+  {
+    "key": "reception",
+    "source": "office-reception-counter-kit.glb",
+    "label": "Recepcja",
+    "size": [
+      1.7999999523162842,
+      1.0499999523162842,
+      0.550000011920929
+    ],
+    "gpu": 890,
+    "bytes_gpu": 92104,
+    "asset": "int_reception"
+  },
+  {
+    "key": "monitor",
+    "source": "room-monitor-kit.glb",
+    "label": "Monitor",
+    "size": [
+      0.6200000047683716,
+      0.4950000047683716,
+      0.1899999976158142
+    ],
+    "gpu": 2432,
+    "bytes_gpu": 239828,
+    "asset": "int_monitor"
+  },
+  {
+    "key": "keyboard",
+    "source": "elec-kbd-kit.glb",
+    "label": "Klawiatura",
+    "size": [
+      0.44999998807907104,
+      0.02884325012564659,
+      0.15080000460147858
+    ],
+    "gpu": 5068,
+    "bytes_gpu": 497816,
+    "asset": "int_keyboard"
+  },
+  {
+    "key": "printer",
+    "source": "room-printer-kit.glb",
+    "label": "Drukarka",
+    "size": [
+      0.44999998807907104,
+      0.3490000069141388,
+      0.5633000135421753
+    ],
+    "gpu": 3378,
+    "bytes_gpu": 338772,
+    "asset": "int_printer"
+  },
+  {
+    "key": "whiteboard",
+    "source": "office-writing-board-kit.glb",
+    "label": "Tablica",
+    "size": [
+      1.9800001382827759,
+      1.8120000360608102,
+      0.6159999966621399
+    ],
+    "gpu": 2456,
+    "bytes_gpu": 243824,
+    "asset": "int_whiteboard"
+  },
+  {
+    "key": "binder",
+    "source": "office-binder-file-kit.glb",
+    "label": "Pojemnik na dokumenty",
+    "size": [
+      0.10000002384185791,
+      0.3100000023841858,
+      0.27000001072883606
+    ],
+    "gpu": 912,
+    "bytes_gpu": 90328,
+    "asset": "int_binder"
+  },
+  {
+    "key": "executivedesk",
+    "source": "office-executive-desk-kit.glb",
+    "label": "Biurko dyrektorskie",
+    "size": [
+      1.7999999523162842,
+      0.7200000286102295,
+      0.8999999761581421
+    ],
+    "gpu": 2284,
+    "bytes_gpu": 235628,
+    "asset": "int_executivedesk"
+  },
+  {
+    "key": "meetingtable",
+    "source": "office-meeting-table-kit.glb",
+    "label": "Stół konferencyjny",
+    "size": [
+      3.0,
+      0.722000002861023,
+      1.2000000476837158
+    ],
+    "gpu": 4152,
+    "bytes_gpu": 406668,
+    "asset": "int_meetingtable"
+  },
+  {
+    "key": "meetingchair",
+    "source": "office-meeting-chair-kit.glb",
+    "label": "Krzesło konferencyjne",
+    "size": [
+      0.48000001907348633,
+      0.8199999928474426,
+      0.49620233476161957
+    ],
+    "gpu": 3744,
+    "bytes_gpu": 370356,
+    "asset": "int_meetingchair"
+  },
+  {
+    "key": "filing",
+    "source": "office-filing-cabinet-kit.glb",
+    "label": "Szafa dokumentowa",
+    "size": [
+      0.3880000114440918,
+      1.334999918937683,
+      0.6220000088214874
+    ],
+    "gpu": 5972,
+    "bytes_gpu": 583120,
+    "asset": "int_filing"
+  },
+  {
+    "key": "partition",
+    "source": "office-low-partition-kit.glb",
+    "label": "Przegroda",
+    "size": [
+      0.8999999761581421,
+      1.330000102519989,
+      0.054999999701976776
+    ],
+    "gpu": 396,
+    "bytes_gpu": 41624,
+    "asset": "int_partition"
+  },
+  {
+    "key": "projector",
+    "source": "office-projector-screen-kit.glb",
+    "label": "Ekran projekcyjny",
+    "size": [
+      1.9059998989105225,
+      2.0039222240448,
+      0.7150000035762787
+    ],
+    "gpu": 2656,
+    "bytes_gpu": 262960,
+    "asset": "int_projector"
+  },
+  {
+    "key": "houseplant",
+    "source": "room-houseplant-kit.glb",
+    "label": "Roślina",
+    "size": [
+      0.8233862519264221,
+      0.7041824460029602,
+      0.7915417551994324
+    ],
+    "gpu": 970,
+    "bytes_gpu": 217100,
+    "asset": "int_houseplant"
+  },
+  {
+    "key": "coffee",
+    "source": "coffee-machine.glb",
+    "label": "Ekspres",
+    "size": [
+      0.24500000476837158,
+      0.3386000096797943,
+      0.40211667120456696
+    ],
+    "gpu": 16552,
+    "bytes_gpu": 1644096,
+    "asset": "int_coffee"
+  },
+  {
+    "key": "floorlamp",
+    "source": "room-floor-lamp-kit.glb",
+    "label": "Lampa stojąca",
+    "size": [
+      0.3999999761581421,
+      1.5499999523162842,
+      0.4000000059604645
+    ],
+    "gpu": 844,
+    "bytes_gpu": 85744,
+    "asset": "int_floorlamp"
+  },
+  {
+    "key": "oven",
+    "source": "pizza-oven (1).glb",
+    "label": "Piec do pizzy",
+    "size": [
+      1.5687276721000671,
+      1.662916898727417,
+      1.8333950638771057
+    ],
+    "gpu": 19560,
+    "bytes_gpu": 1938764,
+    "asset": "int_oven"
+  },
+  {
+    "key": "fridge",
+    "source": "restaurant-reach-in-refrigerator-cooler.glb",
+    "label": "Lodówka",
+    "size": [
+      1.2160000167787075,
+      1.899999976158142,
+      0.6499400436878204
+    ],
+    "gpu": 1072,
+    "bytes_gpu": 114232,
+    "asset": "int_fridge"
+  },
+  {
+    "key": "prep",
+    "source": "restaurant-refrigerated-prep-counter.glb",
+    "label": "Stół chłodniczy",
+    "size": [
+      1.5,
+      1.0399999618530273,
+      0.7649999856948853
+    ],
+    "gpu": 1792,
+    "bytes_gpu": 184692,
+    "asset": "int_prep"
+  },
+  {
+    "key": "hood",
+    "source": "restaurant-exhaust-hood.glb",
+    "label": "Okap",
+    "size": [
+      1.5,
+      0.7500001192092896,
+      0.8999999985098839
+    ],
+    "gpu": 128,
+    "bytes_gpu": 18112,
+    "asset": "int_hood"
+  },
+  {
+    "key": "rack",
+    "source": "restaurant-kitchen-racks-dispensers.glb",
+    "label": "Regał kuchenny",
+    "size": [
+      0.7599999904632568,
+      0.4458571672439575,
+      0.16300000250339508
+    ],
+    "gpu": 656,
+    "bytes_gpu": 67620,
+    "asset": "int_rack"
+  },
+  {
+    "key": "steelwork",
+    "source": "restaurant-stainless-worktable.glb",
+    "label": "Stół stalowy",
+    "size": [
+      1.5,
+      0.800000011920929,
+      0.5999999940395355
+    ],
+    "gpu": 472,
+    "bytes_gpu": 48404,
+    "asset": "int_steelwork"
+  },
+  {
+    "key": "sink",
+    "source": "restaurant-commercial-sink-dishwasher.glb",
+    "label": "Zlew",
+    "size": [
+      1.2000000774860382,
+      1.1469999551773071,
+      0.6000000238418579
+    ],
+    "gpu": 1196,
+    "bytes_gpu": 119124,
+    "asset": "int_sink"
+  },
+  {
+    "key": "dishwasher",
+    "source": "restaurant-commercial-sink-dishwasher.glb",
+    "label": "Zmywarka",
+    "size": [
+      0.7719998955726624,
+      1.899999976158142,
+      0.7458817958831787
+    ],
+    "gpu": 436,
+    "bytes_gpu": 49696,
+    "asset": "int_dishwasher"
+  },
+  {
+    "key": "microwave",
+    "source": "restaurant-counter-appliances.glb",
+    "label": "Mikrofalówka",
+    "size": [
+      0.5099999904632568,
+      0.3400000035762787,
+      0.5599999874830246
+    ],
+    "gpu": 516,
+    "bytes_gpu": 63776,
+    "asset": "int_microwave"
+  },
+  {
+    "key": "counter",
+    "source": "restaurant-cafe-counter-modules.glb",
+    "label": "Lada",
+    "size": [
+      1.2000000923871994,
+      1.0,
+      0.6000000238418579
+    ],
+    "gpu": 276,
+    "bytes_gpu": 38616,
+    "asset": "int_counter"
+  },
+  {
+    "key": "pos",
+    "source": "restaurant-fast-food-counter.glb",
+    "label": "Terminal",
+    "size": [
+      0.38000011444091797,
+      0.4700000286102295,
+      0.3199999928474426
+    ],
+    "gpu": 36,
+    "bytes_gpu": 5072,
+    "asset": "int_pos"
+  },
+  {
+    "key": "pizzabox",
+    "source": "pizza-box.glb",
+    "label": "Pudełko na pizzę",
+    "size": [
+      0.34299999475479126,
+      0.3454568237066269,
+      0.3384058177471161
+    ],
+    "gpu": 14648,
+    "bytes_gpu": 1533232,
+    "asset": "int_pizzabox"
+  },
+  {
+    "key": "pizzafood",
+    "source": "pepperoni-pizza.glb",
+    "label": "Pizza",
+    "size": [
+      1.8953882455825806,
+      0.21956300735473633,
+      1.8961260318756104
+    ],
+    "gpu": 19368,
+    "bytes_gpu": 1887812,
+    "asset": "int_pizzafood"
+  },
+  {
+    "key": "flooroffice",
+    "label": "Drewniana podłoga",
+    "size": [
+      16,
+      0.0001,
+      18
+    ],
+    "gpu": 2,
+    "bytes_gpu": 203688,
+    "asset": "int_flooroffice"
+  },
+  {
+    "key": "floorcapital",
+    "label": "Posadzka granitowa",
+    "size": [
+      16,
+      0.0001,
+      18
+    ],
+    "gpu": 2,
+    "bytes_gpu": 182088,
+    "asset": "int_floorcapital"
+  },
+  {
+    "key": "floorpizza",
+    "label": "Płytki ceramiczne",
+    "size": [
+      16,
+      0.0001,
+      18
+    ],
+    "gpu": 2,
+    "bytes_gpu": 185876,
+    "asset": "int_floorpizza"
+  },
+  {
+    "key": "wallstucco",
+    "label": "Tynk",
+    "size": [
+      0.0001,
+      3.4,
+      17
+    ],
+    "gpu": 2,
+    "bytes_gpu": 124556,
+    "asset": "int_wallstucco"
+  },
+  {
+    "key": "menu",
+    "label": "Menu pizzerii",
+    "asset": "int_menu",
+    "size": [
+      3,
+      1.5,
+      0.0001
+    ],
+    "gpu": 2,
+    "bytes_gpu": 62748
+  }
+]

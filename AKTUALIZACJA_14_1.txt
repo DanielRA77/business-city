@@ -1,0 +1,2 @@
+Business City 3D 14.1
+50 budynków tła korzysta z pięciu współdzielonych, uproszczonych modeli z wypalonymi elewacjami. W Canvas pozostaje stara panorama. Nowe tekstury: wykładzina, orzech, beton; wczytywane przy wejściu. Mechanika ruchu i zadań bez zmian. Cienie domyślnie wyłączone.
